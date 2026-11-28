@@ -1,0 +1,6 @@
+{
+  "name": "ORLÉA — Fine Everyday Jewellery",
+  "description": "Elegance in Every Detail. Timeless 18k gold vermeil, recycled sterling silver, and solid 14k gold jewellery crafted for everyday wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

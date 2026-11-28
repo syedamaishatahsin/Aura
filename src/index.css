@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF8F3;
+  --color-beige: #F0EAE0;
+  --color-gold: #C6A56B;
+  --color-gold-dark: #8A6D3B;
+  --color-gold-light: #DFC79B;
+  --color-gold-pressed: #A6864C;
+  --color-charcoal: #292725;
+  --color-muted: #68625B;
+  --color-hairline: #E5DDD0;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF8F3;
+    color: #292725;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: -0.015em;
+  }
+
+  /* WCAG 2.2 AA Focus Visible Rings */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid #8A6D3B;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Subtle custom scrollbar for drawers */
+.atelier-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.atelier-scroll::-webkit-scrollbar-track {
+  background: #FAF8F3;
+}
+.atelier-scroll::-webkit-scrollbar-thumb {
+  background: #D1C5B5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
